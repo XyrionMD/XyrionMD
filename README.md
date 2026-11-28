@@ -18,7 +18,7 @@
 
 ![CXC Downloads](https://img.shields.io/badge/CXC_Downloads-517%2B-brightgreen?style=for-the-badge&logo=android)
 ![NoxarTerm](https://img.shields.io/badge/NoxarTerm-Terminal-blue?style=for-the-badge&logo=gnubash)
-![MegaCore 1](https://img.shields.io/badge/MegaCore_1-AI_Agent-purple?style=for-the-badge&logo=openai)
+![MegaCore](https://img.shields.io/badge/MegaCore_1-AI_Agent-purple?style=for-the-badge&logo=googlegemini)
 
 ---
 
