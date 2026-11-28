@@ -1,20 +1,44 @@
-Hi, I'm Rion. I'm a 14-year-old young programmer and I code using only my phone. Support me by trying out my work, thank you 😆
+# Hi, I'm Rion 👋
+
+> Hi, I'm Rion. I'm a 14-year-old young programmer and I code using only my phone. Support me by trying out my work, thank you 😆
+
+![Profile Views](https://komarev.com/ghpvc/?username=XyrionMD&color=blue&style=flat-square)
+![Followers](https://img.shields.io/github/followers/XyrionMD?style=flat-square)
+![Stars](https://img.shields.io/github/stars/XyrionMD?style=flat-square)
+
+---
 
 ### 🔥 My Projects
 
-**NoxarTerm** - Terminal emulator, lightweight and fast.
+| Project | What is it? | Status |
+| :--- | :--- | :--- |
+| **NoxarTerm** | Terminal emulator, lightweight and fast | 🔥 Active |
+| **CXC** | My project, 500+ downloads in a month! | 🚀 Booming |
+| **MegaCore 1** | AI Agent built with Cordova | 🤖 AI |
 
-**CXC** - My other project, 500+ downloads in a month!
+![CXC Downloads](https://img.shields.io/badge/CXC_Downloads-517%2B-brightgreen?style=for-the-badge&logo=android)
+![NoxarTerm](https://img.shields.io/badge/NoxarTerm-Terminal-blue?style=for-the-badge&logo=gnubash)
+![MegaCore 1](https://img.shields.io/badge/MegaCore_1-AI_Agent-purple?style=for-the-badge&logo=openai)
 
-**MegaCore** - AI Agent built with Cordova.
+---
+
+### 📊 My GitHub Stats
+
+![Rion's GitHub Stats](https://github-readme-stats.vercel.app/api?username=XyrionMD&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=XyrionMD&layout=compact&theme=tokyonight&hide_border=true)
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=XyrionMD&theme=tokyonight&hide_border=true)
+
+---
 
 ### 💻 What I Use
 
-- Coding only with my phone
-- No PC, no laptop, just HP and determination 🗿
+- Coding only with my phone 🗿
+- No PC, no laptop, just HP and determination
 
 ### ⭐ Support Me
 
-If you want to support me, just give a star or follow me. That's already more than enough 😆
+If you want to support me, just give a **star** or **follow** me. That's already more than enough 😆
 
 Thanks for stopping by!
