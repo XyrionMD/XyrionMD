@@ -14,7 +14,7 @@
 | :--- | :--- | :--- |
 | **NoxarTerm** | Terminal emulator, lightweight and fast | 🔥 Active |
 | **CXC** | My project, 500+ downloads in a month! | 🚀 Booming |
-| **MegaCore 1** | AI Agent built with Cordova | 🤖 AI |
+| **MegaCore** | AI Agent built with Cordova | 🤖 AI |
 
 ![CXC Downloads](https://img.shields.io/badge/CXC_Downloads-517%2B-brightgreen?style=for-the-badge&logo=android)
 ![NoxarTerm](https://img.shields.io/badge/NoxarTerm-Terminal-blue?style=for-the-badge&logo=gnubash)
