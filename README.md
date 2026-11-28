@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Rion. I'm a 14-year-old young programmer and I code using only my phone. Support me by trying out my work, thank you 😆
 
-<!--
-**XyrionMD/XyrionMD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔥 My Projects
 
-Here are some ideas to get you started:
+**NoxarTerm** - Terminal emulator, lightweight and fast.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**CXC** - My other project, 500+ downloads in a month!
+
+**MegaCore** - AI Agent built with Cordova.
+
+### 💻 What I Use
+
+- Coding only with my phone
+- No PC, no laptop, just HP and determination 🗿
+
+### ⭐ Support Me
+
+If you want to support me, just give a star or follow me. That's already more than enough 😆
+
+Thanks for stopping by!
