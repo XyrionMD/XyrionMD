@@ -16,7 +16,7 @@
 | **CXC** | My project, 500+ downloads in a month! | 🚀 Booming |
 | **MegaCore** | AI Agent built with Cordova | 🤖 AI |
 
-![CXC Downloads](https://img.shields.io/badge/CXC_Downloads-517%2B-brightgreen?style=for-the-badge&logo=android)
+![CXC Downloads](https://img.shields.io/pypi/dm/cxc?style=for-the-badge&logo=pypi&logoColor=white&label=CXC%20Downloads)
 ![NoxarTerm](https://img.shields.io/badge/NoxarTerm-Terminal-blue?style=for-the-badge&logo=gnubash)
 ![MegaCore](https://img.shields.io/badge/MegaCore-AI_Agent-purple?style=for-the-badge&logo=googlegemini)
 
